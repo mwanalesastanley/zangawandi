@@ -1,0 +1,8 @@
+{
+  "name": "Remix: ZangaMeds",
+  "description": "An advanced paperless EHR, persistent Patient Portal, and offline-first Clinical Medicine Logistics platform with local-first delta-sync resiliency.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
